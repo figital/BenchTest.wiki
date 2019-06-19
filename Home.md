@@ -1,4 +1,4 @@
-Welcome to the BenchTest wiki!
+Welcome to "BenchTest" wiki.
 
 * Here's a link to the [Library](Library).
 * Here are some notes on [these tests](TestNotes).
