@@ -1,0 +1,1 @@
+* no GUI table builder sucks (ala VisualEditor)
